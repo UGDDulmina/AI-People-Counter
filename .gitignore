@@ -1,0 +1,15 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.env
+.env.*
+*.pt
+*.mp4
+*.avi
+*.mov
+data/input/*
+data/output/*
+.streamlit/secrets.toml
+.vscode/
