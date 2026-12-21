@@ -1,6 +1,8 @@
 import numpy as np
 from ultralytics import YOLO
 
+from download_model import download_model
+
 from src.config import (
     MODEL_PATH,
     TRACKER_CONFIG,
@@ -15,6 +17,10 @@ from src.config import (
 class PersonTracker:
 
     def __init__(self):
+
+        if not MODEL_PATH.exists():
+            download_model()
+
         self.model = YOLO(str(MODEL_PATH))
 
     def track(self, frame: np.ndarray) -> list[dict]:

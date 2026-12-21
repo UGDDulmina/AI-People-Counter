@@ -1,0 +1,17 @@
+services:
+  ai-people-counter:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: ai-people-counter:latest
+    container_name: ai-people-counter
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data/videos:/app/data/videos
+      - ./outputs:/app/outputs
+    environment:
+      PYTHONUNBUFFERED: "1"
+      PYTHONPATH: /app
+      YOLO_CONFIG_DIR: /home/user/.config/Ultralytics
+    restart: unless-stopped
