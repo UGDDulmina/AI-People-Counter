@@ -7,34 +7,24 @@ MODELS_DIR = BASE_DIR / "models"
 MODEL_PATH = MODELS_DIR / "yolo11n.pt"
 
 TRACKER_CONFIG = BASE_DIR / "configs" / "bytetrack.yaml"
-# Location of BoT-SORT configuration
 
 PERSON_CLASS_ID = 0
-# Detect only people
 
 CONFIDENCE_THRESHOLD = 0.35
-# Minimum accepted detection confidence
 
 TRACKING_CONFIDENCE_THRESHOLD = 0.10
-# Minimum detection confidence during tracking
 
 IOU_THRESHOLD = 0.45
-# Helps suppress overlapping duplicate detections
 
 IMAGE_SIZE = 640
-# Model inference image size
 
 DEVICE = "cpu"
-# Hardware used for inference
 
 COUNTING_MARGIN = 15
-# Neutral zone distance on either side of the line
 
 MAX_TRACK_AGE = 120
-# Number of frames after which inactive counting histories can be removed
 
 DEFAULT_ENTRY_DIRECTION = "negative_to_positive"
-# Default movement direction considered IN
 
 DATA_DIR = BASE_DIR /"models" /"assets"/ "data"
 
