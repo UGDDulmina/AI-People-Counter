@@ -369,9 +369,6 @@ python -m pytest tests/test_counter.py tests/test_validator.py tests/test_evalua
 
 Video-based evaluation compares manually observed ground-truth counts against the application's predicted IN and OUT counts.
 
-Detailed evaluation results are available in:
-
-[Testing and Evaluation Results](docs/test_results.md)
 
 ## 12. Deployment
 
